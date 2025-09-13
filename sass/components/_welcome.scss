@@ -1,0 +1,78 @@
+.welcome {
+  margin-top: -81px;
+  padding-top: 230px;
+  padding-bottom: 320px;
+
+  background-image: url("../images/welcome-bg.png");
+  background-color: #043e51;
+}
+
+.welcome__container {
+  position: relative;
+}
+
+.welcome__inner {
+  max-width: 537px;
+}
+
+.welcome__label {
+  margin-top: 0;
+  margin-bottom: 40px;
+  padding: 16px 30px;
+
+  display: inline-block;
+  border-radius: 30px;
+  background-color: #094556;
+  font-family: "Schoolbell", sans-serif;
+  font-size: 24px;
+  color: #fff;
+}
+
+.welcome__title {
+  margin-top: 0;
+  margin-bottom: 30px;
+
+  font-size: 64px;
+  line-height: 125%;
+  color: #fff;
+}
+
+.welcome__desc {
+  margin-top: 0;
+  margin-bottom: 50px;
+
+  font-size: 18px;
+  line-height: 160%;
+  color: #849499;
+}
+
+.welcome__list {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.welcome__button-hire {
+  padding: 16px 35px;
+
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  background-color: #ffa63a;
+  font-weight: 600;
+  font-size: 18px;
+  color: #fff;
+}
+
+.welcome__button-work {
+  background-color: inherit;
+  font-weight: 600;
+  font-size: 18px;
+  color: #b6cdd4;
+}
+
+.welcome__image {
+  position: absolute;
+  bottom: -50px;
+  left: 412px;
+}

@@ -1,0 +1,90 @@
+.service {
+  padding-top: 361px;
+  padding-bottom: 100px;
+}
+
+.services__title {
+  margin-top: 0;
+  margin-bottom: 30px;
+
+  font-family: "Schoolbell", sans-serif;
+  font-weight: 400;
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+  color: #265a6a;
+  text-align: center;
+}
+
+.service__title-desc {
+  margin-top: 0;
+  margin-bottom: 70px;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 510px;
+
+  font-weight: 600;
+  font-size: 45px;
+  line-height: 133%;
+  color: #08546c;
+}
+
+.service__list {
+  display: flex;
+  gap: 26px;
+}
+
+.service__item {
+  padding: 32px 29px;
+
+  box-shadow: 0 42px 33px 0 rgba(0, 0, 0, 0.05);
+  background-color: #fff;
+  transition: background-color 250ms, box-shadow 250ms;
+
+  &:hover {
+    box-shadow: 0 42px 33px 0 rgba(0, 0, 0, 0.05);
+    background-color: #08546c;
+  }
+
+  & svg {
+    margin-bottom: 25px;
+  }
+  & svg path {
+    transition: stroke 250ms;
+  }
+  &:hover path {
+    stroke: #ffffff;
+  }
+}
+
+.service__icon {
+  transition: fill 250ms;
+
+  .service__item:hover & {
+    fill: #ffa800;
+  }
+}
+
+.service__subtitle {
+  margin-top: 0;
+  margin-bottom: 10px;
+
+  font-weight: 600;
+  font-size: 24px;
+  color: #0f1221;
+  transition: color 250ms;
+
+  .service__item:hover & {
+    color: #ffffff;
+  }
+}
+
+.service__desc {
+  margin: 0;
+
+  line-height: 160%;
+  transition: color 250ms;
+
+  .service__item:hover & {
+    color: #b2bbbd;
+  }
+}

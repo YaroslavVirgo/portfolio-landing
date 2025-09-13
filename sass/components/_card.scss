@@ -1,0 +1,56 @@
+.card {
+  margin-right: 137px;
+  max-width: 585px;
+}
+
+.card__image {
+  margin-bottom: 40px;
+}
+
+.card__title {
+  margin-top: 0;
+  margin-bottom: 20px;
+
+  font-weight: 600;
+  font-size: 35px;
+  line-height: 129%;
+  color: #08546c;
+}
+
+.card__desc {
+  margin-top: 0;
+  margin-bottom: 20px;
+
+  line-height: 169%;
+  color: #757575;
+}
+
+.card__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card__meta {
+  margin: 0;
+
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #757575;
+}
+
+.card__category {
+  margin: 0 20px;
+  padding: 12px 26px;
+  display: inline-block;
+  border-radius: 30px;
+  background-color: #fff8eb;
+  color: #ffa800;
+}
+
+.card__date {
+  margin: 0;
+
+  font-size: 14px;
+  color: #757575;
+}

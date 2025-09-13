@@ -1,0 +1,52 @@
+.tentimonial {
+  padding-top: 102px;
+  padding-bottom: 82px;
+
+  background-image: url("../images/tentimonial-bg.png");
+  background-color: #08546c;
+}
+
+.tentimonial__container {
+  position: relative;
+
+  &::before {
+    content: "";
+    display: block;
+    width: 639px;
+    height: 542px;
+    transform: translateX(-32px);
+    background-image: url("../images/tentimonial.png");
+  }
+}
+
+.tentimonial__inner {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  max-width: 534px;
+
+  &::before {
+    content: "";
+    display: block;
+    margin-bottom: 40px;
+    width: 50px;
+    height: 37px;
+    background-image: url("../images/tentimonial-quote.svg");
+  }
+}
+
+.tentimonial__desc {
+  margin-top: 0;
+  margin-bottom: 20px;
+
+  font-weight: 500;
+  line-height: 160%;
+  color: #fff;
+}
+
+.tentimonial__label {
+  margin: 0;
+
+  color: #aabfc6;
+}

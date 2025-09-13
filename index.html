@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+      integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/main.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Schoolbell&display=swap"
+      rel="stylesheet"
+    />
+    <title>Portfolio</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__container">
+        <nav class="site-nav">
+          <a href="" class="site-nav__logo"
+            ><img src="./images/logo-white.svg" alt=""
+          /></a>
+          <ul class="site-nav__list">
+            <li class="site-nav__item">
+              <a href="" class="site-nav__link site-nav__link--active">Home</a>
+            </li>
+            <li class="site-nav__item">
+              <a href="" class="site-nav__link">About</a>
+            </li>
+            <li class="site-nav__item">
+              <a href="" class="site-nav__link">Service</a>
+            </li>
+            <li class="site-nav__item">
+              <a href="" class="site-nav__link">Portfolio</a>
+            </li>
+            <li class="site-nav__item">
+              <a href="" class="site-nav__link">Blog</a>
+            </li>
+          </ul>
+        </nav>
+
+        <button class="header__button" type="button">Contact</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="welcome">
+        <div class="container welcome__container">
+          <div class="welcome__inner">
+            <p class="welcome__label">Hey, I’m Musa</p>
+            <h1 class="welcome__title">
+              Building Digital Products, Brands & Experience.
+            </h1>
+            <p class="welcome__desc">
+              A Product Design and Visual Designer in SF I”m Specialize in
+              UI/UX, Responsive web design, and visual Development.
+            </p>
+
+            <ul class="welcome__list">
+              <li class="welcome__item">
+                <button class="welcome__button-hire" type="button">
+                  Hire Me
+                </button>
+              </li>
+              <li class="welcome__item">
+                <a class="welcome__button-work" href="">My Work</a>
+              </li>
+            </ul>
+          </div>
+
+          <img src="./images/welcome.png" alt="" class="welcome__image" />
+
+          <div class="reviews">
+            <p class="reviews__comment">
+              ‘’Musa has benn an outstanding contributor to our team’s UI
+              Designer needs highly recommened’’
+            </p>
+            <div class="reviews__inner">
+              <img src="./images/reviews.svg" alt="" class="reviews__image" />
+              <div class="reviews__inner-text">
+                <h2 class="reviews__title">Jason Holder</h2>
+                <p class="reviews__label">UX Designer at Futura</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="statistic">
+        <div class="container statistic__container">
+          <h2 class="statistic__title">Statistic</h2>
+
+          <ul class="statistic__list">
+            <li class="statistic__item">
+              <h3 class="statistic__subtitle">300+</h3>
+              <p class="statistic__desc">Project Delivery</p>
+            </li>
+            <li class="statistic__item">
+              <h3 class="statistic__subtitle">8</h3>
+              <p class="statistic__desc">Years Experience</p>
+            </li>
+            <li class="statistic__item">
+              <h3 class="statistic__subtitle">16</h3>
+              <p class="statistic__desc">Awards</p>
+            </li>
+            <li class="statistic__item">
+              <h3 class="statistic__subtitle">70+</h3>
+              <p class="statistic__desc">Happy Clients</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="service">
+        <div class="container">
+          <h2 class="services__title">Services</h2>
+          <p class="service__title-desc">
+            Building Digital Product With Better Experience
+          </p>
+
+          <ul class="service__list">
+            <li class="service__item">
+              <svg
+                width="50"
+                height="50"
+                viewBox="0 0 50 50"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle
+                  cx="25"
+                  cy="25"
+                  r="25"
+                  fill="#F5FBFC"
+                  class="service__icon"
+                />
+                <path
+                  d="M25.5 20.5C27.5711 20.5 29.25 18.8211 29.25 16.75C29.25 14.6789 27.5711 13 25.5 13C23.4289 13 21.75 14.6789 21.75 16.75C21.75 18.8211 23.4289 20.5 25.5 20.5Z"
+                  stroke="#08546C"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M25.5 38V20.5"
+                  stroke="#08546C"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M16.75 25.5H13C13 28.8152 14.317 31.9946 16.6612 34.3388C19.0054 36.683 22.1848 38 25.5 38C28.8152 38 31.9946 36.683 34.3388 34.3388C36.683 31.9946 38 28.8152 38 25.5H34.25"
+                  stroke="#08546C"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <h3 class="service__subtitle">UI/UX Design</h3>
+              <p class="service__desc">
+                I’ve created a user interface and user experience with some
+                proccess and method.
+              </p>
+            </li>
+            <li class="service__item">
+              <svg
+                width="50"
+                height="50"
+                viewBox="0 0 50 50"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle
+                  cx="25"
+                  cy="25"
+                  r="25"
+                  fill="#F5FBFC"
+                  class="service__icon"
+                />
+                <path
+                  d="M16.75 32.4444H15.5C14.837 32.4444 14.2011 32.1518 13.7322 31.6309C13.2634 31.1099 13 30.4034 13 29.6667V15.7778C13 15.0411 13.2634 14.3345 13.7322 13.8136C14.2011 13.2927 14.837 13 15.5 13H35.5C36.163 13 36.7989 13.2927 37.2678 13.8136C37.7366 14.3345 38 15.0411 38 15.7778V29.6667C38 30.4034 37.7366 31.1099 37.2678 31.6309C36.7989 32.1518 36.163 32.4444 35.5 32.4444H34.25"
+                  stroke="#08546C"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M25.5 29.6667L31.75 38.0001H19.25L25.5 29.6667Z"
+                  stroke="#08546C"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <h3 class="service__subtitle">Web Development</h3>
+              <p class="service__desc">
+                I’ve created a user interface and user experience with some
+                proccess and method.
+              </p>
+            </li>
+            <li class="service__item">
+              <svg
+                width="50"
+                height="50"
+                viewBox="0 0 50 50"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle
+                  cx="25"
+                  cy="25"
+                  r="25"
+                  fill="#F5FBFC"
+                  class="service__icon"
+                />
+                <path
+                  d="M13 25C13 25 17.9091 15 26.5 15C35.0909 15 40 25 40 25C40 25 35.0909 35 26.5 35C17.9091 35 13 25 13 25Z"
+                  stroke="#08546C"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M26.5002 28.75C28.5336 28.75 30.182 27.0711 30.182 25C30.182 22.9289 28.5336 21.25 26.5002 21.25C24.4668 21.25 22.8184 22.9289 22.8184 25C22.8184 27.0711 24.4668 28.75 26.5002 28.75Z"
+                  stroke="#08546C"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <h3 class="service__subtitle">Visual Branding</h3>
+              <p class="service__desc">
+                I’ve created a user interface and user experience with some
+                proccess and method.
+              </p>
+            </li>
+            <li class="service__item">
+              <svg
+                width="50"
+                height="50"
+                viewBox="0 0 50 50"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle
+                  cx="25"
+                  cy="25"
+                  r="25"
+                  fill="#F5FBFC"
+                  class="service__icon"
+                />
+                <path
+                  d="M25.5 20.5C27.5711 20.5 29.25 18.8211 29.25 16.75C29.25 14.6789 27.5711 13 25.5 13C23.4289 13 21.75 14.6789 21.75 16.75C21.75 18.8211 23.4289 20.5 25.5 20.5Z"
+                  stroke="#08546C"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M25.5 38V20.5"
+                  stroke="#08546C"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M16.75 25.5H13C13 28.8152 14.317 31.9946 16.6612 34.3388C19.0054 36.683 22.1848 38 25.5 38C28.8152 38 31.9946 36.683 34.3388 34.3388C36.683 31.9946 38 28.8152 38 25.5H34.25"
+                  stroke="#08546C"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <h3 class="service__subtitle">App Development</h3>
+              <p class="service__desc">
+                I’ve created a user interface and user experience with some
+                proccess and method.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="feature">
+        <div class="container">
+          <h2 class="feature__title-section">Featured My Portfolio</h2>
+          <p class="feature__desc-section">
+            Explore some of my latest website projects. Non suscipit ex blandit
+            vitae. Pellentesque vel urna id massa sagittis luctus Fusce iaculis.
+          </p>
+
+          <ul class="feature__list">
+            <li class="feature__item">
+              <h3 class="feature__title">Website Design</h3>
+              <p class="feature__desc">
+                Our website designers have penetrated the mysteries of emotional
+                response to color, image, and eye-tracking. Every element is
+                geared to create maximum appeal.
+              </p>
+              <a href="" class="feature__link"
+                >Read Case Study<svg
+                  class="feature__link-icon"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M1 9H17"
+                    stroke="#08546C"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M9 1L17 9L9 17"
+                    stroke="#08546C"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg
+              ></a>
+            </li>
+            <li class="feature__item">
+              <h3 class="feature__title">Product Design</h3>
+              <p class="feature__desc">
+                Our Product designers have penetrated the mysteries of emotional
+                response to color, image, and eye-tracking. Every element is
+                geared to create maximum appeal.
+              </p>
+              <a href="" class="feature__link"
+                >Read Case Study<svg
+                  class="feature__link-icon"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M1 9H17"
+                    stroke="#08546C"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M9 1L17 9L9 17"
+                    stroke="#08546C"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg
+              ></a>
+            </li>
+            <li class="feature__item">
+              <h3 class="feature__title">App Design</h3>
+              <p class="feature__desc">
+                Our App designers have penetrated the mysteries of emotional
+                response to color, image, and eye-tracking. Every element is
+                geared to create maximum appeal.
+              </p>
+              <a href="" class="feature__link"
+                >Read Case Study<svg
+                  class="feature__link-icon"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M1 9H17"
+                    stroke="#08546C"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M9 1L17 9L9 17"
+                    stroke="#08546C"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg
+              ></a>
+            </li>
+            <li class="feature__item">
+              <h3 class="feature__title">DashBoard Design</h3>
+              <p class="feature__desc">
+                Our Dashboard designers have penetrated the mysteries of
+                emotional response to color, image, and eye-tracking. Every
+                element is geared to create maximum appeal.
+              </p>
+              <a href="" class="feature__link"
+                >Read Case Study
+                <svg
+                  class="feature__link-icon"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M1 9H17"
+                    stroke="#08546C"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M9 1L17 9L9 17"
+                    stroke="#08546C"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="tentimonial">
+        <div class="container tentimonial__container">
+          <div class="tentimonial__inner">
+            <h2 class="visually-hidden">Tentimonial</h2>
+
+            <p class="tentimonial__desc">
+              Managed Services team acts like an extension of yours to expertly
+              respond to any and all feedback, and scan and evaluate reviews for
+              any legal concerns, profanity or slander, or any policy violations
+              of community and content. Services, analytics and reports can be
+              customized by location, project or initiative.
+            </p>
+            <p class="tentimonial__label">Mohammad Musa - CEO at Company</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="blog">
+        <div class="container blog__container">
+          <div class="blog__inner">
+            <h2 class="blog__title-section">My Blog And News</h2>
+            <p class="blog__desc-section">
+              If It’s abillboard ad, you’ll need a super catchy headline due to
+              the speed at which people will pass.
+            </p>
+            <a href="" class="blog__link">Go To The Blog</a>
+          </div>
+
+          <article class="card">
+            <img src="./images/card.jpg" alt="" class="card__image" />
+            <h3 class="card__title">
+              How This Agency Helped My Business And Career Journey?
+            </h3>
+            <p class="card__desc">
+              A successful marketing plan relies heavily on the pulling-power of
+              advertising copy. writing result-oriented ad copy is dificult, as
+              it must appeal to, entice, and onviced consumers tp action.
+            </p>
+            <div class="card__inner">
+              <p class="card__meta">
+                Published in
+                <span class="card__category">Marketing</span> Category
+              </p>
+              <p class="card__date">05 jun, 2021</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__container">
+        <div class="footer__inner">
+          <a href="" class="footer__logo"
+            ><img src="./images/logo-black.svg" alt=""
+          /></a>
+          <p class="footer__label">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lectus
+            mattis nunc aliquam tincidunt est non.
+          </p>
+
+          <ul class="social-list">
+            <li class="social-list__item">
+              <a href="" class="social-list__link"
+                ><svg
+                  width="30"
+                  height="30"
+                  viewBox="0 0 30 30"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <g clip-path="url(#clip0_26_91)">
+                    <path
+                      d="M19.9959 4.98125H22.7346V0.21125C22.2621 0.14625 20.6371 0 18.7446 0C14.7959 0 12.0909 2.48375 12.0909 7.04875V11.25H7.7334V16.5825H12.0909V30H17.4334V16.5837H21.6146L22.2784 11.2513H17.4321V7.5775C17.4334 6.03625 17.8484 4.98125 19.9959 4.98125Z"
+                      fill="#757575"
+                    />
+                  </g>
+                  <defs>
+                    <clipPath id="clip0_26_91">
+                      <rect width="30" height="30" fill="white" />
+                    </clipPath>
+                  </defs></svg
+              ></a>
+            </li>
+            <li class="social-list__item">
+              <a href="" class="social-list__link"
+                ><svg
+                  width="34"
+                  height="34"
+                  viewBox="0 0 34 34"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M24.5 2H9.5C5.35786 2 2 5.35786 2 9.5V24.5C2 28.6421 5.35786 32 9.5 32H24.5C28.6421 32 32 28.6421 32 24.5V9.5C32 5.35786 28.6421 2 24.5 2Z"
+                    stroke="#757575"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M22.9996 16.0545C23.1847 17.3028 22.9714 18.5778 22.3902 19.698C21.8089 20.8182 20.8893 21.7266 19.762 22.294C18.6347 22.8614 17.3572 23.0589 16.1112 22.8584C14.8652 22.6579 13.7142 22.0696 12.8218 21.1772C11.9294 20.2848 11.3412 19.1338 11.1407 17.8878C10.9402 16.6418 11.1377 15.3643 11.7051 14.237C12.2724 13.1098 13.1808 12.1901 14.301 11.6088C15.4212 11.0276 16.6962 10.8144 17.9446 10.9995C19.2179 11.1883 20.3968 11.7817 21.3071 12.6919C22.2174 13.6022 22.8107 14.7811 22.9996 16.0545Z"
+                    stroke="#757575"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M25.25 8.75H25.265"
+                    stroke="#757575"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg
+              ></a>
+            </li>
+            <li class="social-list__item">
+              <a href="" class="social-list__link"
+                ><svg
+                  width="35"
+                  height="30"
+                  viewBox="0 0 35 30"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M35 0.0168121C33.4765 1.14614 31.7897 2.0099 30.0045 2.57482C29.0464 1.41704 27.773 0.596446 26.3566 0.224004C24.9403 -0.148438 23.4492 -0.0547524 22.0851 0.492389C20.7211 1.03953 19.5498 2.01373 18.7297 3.28323C17.9097 4.55272 17.4804 6.05627 17.5 7.59051V9.26241C14.7042 9.33859 11.9338 8.68696 9.4357 7.36555C6.93755 6.04414 4.78914 4.09396 3.18182 1.68871C3.18182 1.68871 -3.18182 16.7358 11.1364 23.4234C7.85993 25.7606 3.95684 26.9326 0 26.7672C14.3182 35.1267 31.8182 26.7672 31.8182 7.54035C31.8167 7.07465 31.7741 6.6101 31.6909 6.15268C33.3146 4.4699 34.4604 2.34529 35 0.0168121Z"
+                    fill="#757575"
+                  /></svg
+              ></a>
+            </li>
+            <li class="social-list__item">
+              <a href="" class="social-list__link"
+                ><svg
+                  width="30"
+                  height="30"
+                  viewBox="0 0 30 30"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M21 9.47363C23.3869 9.47363 25.6761 10.4718 27.364 12.2484C29.0518 14.0251 30 16.4347 30 18.9473V29.9999H24V18.9473C24 18.1098 23.6839 17.3066 23.1213 16.7143C22.5587 16.1221 21.7956 15.7894 21 15.7894C20.2044 15.7894 19.4413 16.1221 18.8787 16.7143C18.3161 17.3066 18 18.1098 18 18.9473V29.9999H12V18.9473C12 16.4347 12.9482 14.0251 14.636 12.2484C16.3239 10.4718 18.6131 9.47363 21 9.47363Z"
+                    fill="#757575"
+                  />
+                  <path d="M6 11.0527H0V30.0001H6V11.0527Z" fill="#757575" />
+                  <path
+                    d="M3 6.31579C4.65685 6.31579 6 4.90195 6 3.15789C6 1.41384 4.65685 0 3 0C1.34315 0 0 1.41384 0 3.15789C0 4.90195 1.34315 6.31579 3 6.31579Z"
+                    fill="#757575"
+                  /></svg
+              ></a>
+            </li>
+          </ul>
+        </div>
+
+        <ul class="footer__list">
+          <li class="footer__item">
+            <ul class="pages__list">
+              <p class="title-list">Pages</p>
+              <li class="pages__item">
+                <a href="" class="pages__link">Home</a>
+              </li>
+              <li class="pages__item">
+                <a href="" class="pages__link">About</a>
+              </li>
+              <li class="pages__item">
+                <a href="" class="pages__link">Service</a>
+              </li>
+              <li class="pages__item">
+                <a href="" class="pages__link">Portfolio</a>
+              </li>
+              <li class="pages__item">
+                <a href="" class="pages__link">Blog</a>
+              </li>
+            </ul>
+          </li>
+          <li class="footer__item">
+            <ul class="services__list">
+              <p class="title-list">Services</p>
+              <li class="services__item">
+                <a href="" class="services__link">Web Design</a>
+              </li>
+              <li class="services__item">
+                <a href="" class="services__link">App Design</a>
+              </li>
+              <li class="services__item">
+                <a href="" class="services__link">Dashboard</a>
+              </li>
+              <li class="services__item">
+                <a href="" class="services__link">Illustration</a>
+              </li>
+              <li class="services__item">
+                <a href="" class="services__link">Development</a>
+              </li>
+            </ul>
+          </li>
+          <li class="footer__item">
+            <ul class="contact__list">
+              <p class="title-list">Contact</p>
+              <li class="contact__item">
+                <a href="tel:+008899988822" class="contact__link"
+                  >+00 88 999 888 22</a
+                >
+              </li>
+              <li class="contact__item">
+                <a href="mailto:example@gmail.com" class="contact__link"
+                  >example@gmail.com</a
+                >
+              </li>
+              <li class="contact__item">
+                <a href="" class="contact__link">www.portfolio.com</a>
+              </li>
+              <li class="contact__item">
+                <address>44, Housing State, 3200</address>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
